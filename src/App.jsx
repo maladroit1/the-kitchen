@@ -1,6 +1,10 @@
 import { useState, useMemo } from 'react';
 import { Search, ArrowLeft, Minus, Plus, Clock, Users, ChevronRight } from 'lucide-react';
-import recipesData from './data/recipes.json';
+import baseRecipesData from './data/recipes.json';
+import crockpotMongolianBeef from './data/crockpot-mongolian-beef-gf.json';
+
+// Keep the feature recipe separate from the existing collection.
+const recipesData = { ...baseRecipesData, recipes: [...baseRecipesData.recipes, crockpotMongolianBeef] };
 
 // Photo paths in recipes.json are root-absolute ("/photos/x.jpg"); BASE_URL keeps them
 // working when the site is served from a subpath (GitHub Pages) as well as root (Netlify).
@@ -360,7 +364,7 @@ function RecipeCard({ recipe, onClick, delay = 0, siblingCount = 1 }) {
         {recipe.photo && (
           <img
             src={assetUrl(recipe.photo)}
-            alt={recipe.title}
+            alt={recipe.photoAlt || recipe.title}
             className="absolute inset-0 w-full h-full object-cover"
             onError={(e) => { e.currentTarget.style.display = 'none'; }}
           />
@@ -620,6 +624,28 @@ function DetailView({ recipe, allRecipes, onBack, onSelect }) {
           ))}
         </div>
       </section>
+
+      {recipe.feature && (
+        <figure className="mb-12 border border-stone-300 bg-stone-50/60">
+          <img
+            src={assetUrl(recipe.feature.photo)}
+            alt={recipe.feature.alt}
+            loading="lazy"
+            decoding="async"
+            className="w-full aspect-[16/9] object-cover"
+          />
+          <figcaption className="px-5 py-5 sm:px-7">
+            <div className="font-mono text-[10px] uppercase tracking-[0.22em]" style={{ color: accent }}>
+              {recipe.feature.kicker}
+            </div>
+            <p className="font-display text-2xl text-stone-900 mt-2">{recipe.feature.highlight}</p>
+            <p className="text-sm text-stone-600 mt-2">{recipe.feature.caption}</p>
+            <p className="text-xs text-stone-600 mt-3">
+              Adapted from <a href={recipe.feature.source} className="underline underline-offset-4">{recipe.feature.credit}</a>. Images are illustrative.
+            </p>
+          </figcaption>
+        </figure>
+      )}
 
       <section className="mb-12">
         <h2 className="font-display text-3xl font-medium mb-5 text-stone-900">Method</h2>
