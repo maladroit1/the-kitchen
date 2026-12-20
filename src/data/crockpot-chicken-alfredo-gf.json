@@ -1,0 +1,161 @@
+{
+  "id": "crockpot-chicken-alfredo-gf-v1",
+  "family": "crockpot-chicken-alfredo-gf",
+  "title": "Crockpot Chicken Alfredo",
+  "version": "v1",
+  "author": "The Kitchen",
+  "badge": "Gluten-Free · Slow Cooker",
+  "icon": "🍝",
+  "accent": "#5C653D",
+  "description": "Fork-tender chicken, broccoli and gluten-free penne in a silky garlic-Parmesan sauce. Finish with lemon, black pepper and a pinch of chili flakes.",
+  "baseServings": 6,
+  "servingsLabel": "servings",
+  "activeMinutes": 25,
+  "totalMinutes": 275,
+  "tags": [
+    "chicken",
+    "pasta",
+    "alfredo",
+    "gluten-free",
+    "slow cooker",
+    "crockpot",
+    "dinner"
+  ],
+  "photo": "/photos/crockpot-chicken-alfredo-gf-hero.webp",
+  "photoAlt": "Gluten-free penne with shredded chicken and broccoli in Parmesan Alfredo sauce",
+  "feature": {
+    "kicker": "Slow cooker edition",
+    "highlight": "Slow-cook the chicken. Finish the sauce off heat.",
+    "photo": "/photos/crockpot-chicken-alfredo-gf-crock.webp",
+    "alt": "A wooden spoon lifts creamy shredded chicken and broccoli from the slow cooker",
+    "caption": "The creamy chicken and broccoli just before tossing with the penne.",
+    "source": "https://youtube.com/shorts/YMAGBhjAwTU?is=4gQrMLcda_uBblSw",
+    "credit": "iRick Wiggins’s Slow Cooker Chicken Alfredo"
+  },
+  "ingredients": [
+    {
+      "id": "i1",
+      "name": "boneless, skinless chicken thighs, thawed and trimmed",
+      "amount": 750,
+      "unit": "g",
+      "section": "For the crockpot"
+    },
+    {
+      "id": "i2",
+      "name": "low-sodium chicken broth, labeled gluten-free",
+      "amount": 180,
+      "unit": "g",
+      "section": "For the crockpot"
+    },
+    {
+      "id": "i3",
+      "name": "garlic, finely grated",
+      "amount": 15,
+      "unit": "g",
+      "section": "For the crockpot"
+    },
+    {
+      "id": "i4",
+      "name": "fine sea salt",
+      "amount": 4,
+      "unit": "g",
+      "section": "For the crockpot"
+    },
+    {
+      "id": "i5",
+      "name": "ground black pepper",
+      "amount": 2,
+      "unit": "g",
+      "section": "For the crockpot"
+    },
+    {
+      "id": "i6",
+      "name": "heavy cream",
+      "amount": 240,
+      "unit": "g",
+      "section": "For the Alfredo"
+    },
+    {
+      "id": "i7",
+      "name": "plain cream cheese, softened and diced",
+      "amount": 110,
+      "unit": "g",
+      "section": "For the Alfredo"
+    },
+    {
+      "id": "i8",
+      "name": "Parmesan, finely grated from a block",
+      "amount": 100,
+      "unit": "g",
+      "section": "For the Alfredo"
+    },
+    {
+      "id": "i9",
+      "name": "broccoli florets, cut bite-size",
+      "amount": 300,
+      "unit": "g",
+      "section": "To serve"
+    },
+    {
+      "id": "i10",
+      "name": "gluten-free penne, dry",
+      "amount": 340,
+      "unit": "g",
+      "section": "To serve"
+    },
+    {
+      "id": "i11",
+      "name": "lemon juice",
+      "amount": 12,
+      "unit": "g",
+      "section": "To serve"
+    },
+    {
+      "id": "i12",
+      "name": "red pepper flakes (optional)",
+      "amount": 1,
+      "unit": "g",
+      "section": "To serve"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "title": "Start the chicken",
+      "content": "Lay the thawed thighs in a 4–6 quart slow cooker. Add broth, garlic, salt and black pepper. Cover and cook on LOW, checking at 3 hours; allow roughly 3–4 hours, until the thickest thigh reaches at least 165°F (74°C) and shreds easily. Move the chicken to a clean plate and pull it into bite-size pieces."
+    },
+    {
+      "id": "s2",
+      "title": "Cook the pasta and broccoli",
+      "content": "Boil the gluten-free penne separately. Start checking it a minute before the package time. Add the broccoli for the final 2–3 minutes, until bright green and crisp-tender. Save a little pasta water, then drain both."
+    },
+    {
+      "id": "s3",
+      "title": "Finish the Alfredo off heat",
+      "content": "Transfer about half the chicken cooking liquid to a large skillet, keeping the rest nearby. Whisk in the heavy cream and cream cheese over medium-low heat, then let it gently simmer until it lightly coats a spoon. Turn off the heat and stir in the finely grated Parmesan a handful at a time. Add a splash of the reserved cooking liquid or pasta water if needed to loosen it."
+    },
+    {
+      "id": "s4",
+      "title": "Toss and serve",
+      "content": "Return the shredded chicken to the warm crock. Fold in the broccoli and sauce. Toss in the hot penne just before serving. Finish with the lemon juice and optional red pepper flakes. Taste for salt after adding the Parmesan."
+    }
+  ],
+  "notes": [
+    {
+      "title": "Keep it gluten-free",
+      "body": "Choose pasta and broth labeled gluten-free and check any packaged seasonings or sauce ingredients. Use a clean colander and fresh water, not water from wheat pasta."
+    },
+    {
+      "title": "Want it lower-carb?",
+      "body": "Use 100 g drained, labeled gluten-free hearts-of-palm penne per serving in place of the dry pasta (600 g at six portions). Rinse, drain well and warm according to the package. Steam the broccoli separately and loosen the sauce with reserved chicken liquid instead of pasta water."
+    },
+    {
+      "title": "Scale the batch, not the cook time",
+      "body": "The slider changes ingredient weights, not timing. Use a smaller crock for a half batch or split a large batch if needed to stay within your model’s fill guidance. Check chicken with a thermometer."
+    },
+    {
+      "title": "About this version",
+      "body": "Inspired by iRick Wiggins’s Short. The weights and sauce method are The Kitchen’s gluten-free adaptation, not the creator’s exact measurements or a kitchen-tested batch."
+    }
+  ]
+}
