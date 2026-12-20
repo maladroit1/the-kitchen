@@ -1,0 +1,182 @@
+{
+  "id": "crockpot-mongolian-beef-gf-v1",
+  "family": "crockpot-mongolian-beef-gf",
+  "title": "Crockpot Mongolian Beef",
+  "version": "v1",
+  "author": "The Kitchen",
+  "badge": "Gluten-Free · Slow Cooker",
+  "icon": "🍜",
+  "accent": "#8C432C",
+  "description": "Butter-seared chuck turns fork-tender over sliced onions in a glossy ginger-tamari sauce. Finish with spring onions and gluten-free noodles, cooked separately so they hold their bite.",
+  "baseServings": 6,
+  "servingsLabel": "servings",
+  "activeMinutes": 30,
+  "totalMinutes": 330,
+  "tags": [
+    "beef",
+    "crockpot",
+    "slow cooker",
+    "gluten-free",
+    "noodles",
+    "dinner"
+  ],
+  "photo": "/photos/crockpot-mongolian-beef-gf-hero.webp",
+  "photoAlt": "Glazed slices of chuck roast with scallions and gluten-free noodles",
+  "feature": {
+    "kicker": "Slow cooker edition",
+    "highlight": "Brown it first. Then let the slow cooker take over.",
+    "photo": "/photos/crockpot-mongolian-beef-gf-crock.webp",
+    "alt": "Braised chuck and sliced onions lifted from the slow cooker in its glossy sauce",
+    "caption": "Before the noodles go in: tender chuck, soft onions and the braising sauce.",
+    "source": "https://youtube.com/shorts/uux33QHkNt8?is=84k7qP3pCn2l9917",
+    "credit": "Kina_Q’s Crockpot Mongolian Beef"
+  },
+  "ingredients": [
+    {
+      "id": "i1",
+      "name": "beef chuck roast, thawed, trimmed and thinly sliced across the grain",
+      "amount": 900,
+      "unit": "g",
+      "section": "Chuck and onions"
+    },
+    {
+      "id": "i2",
+      "name": "yellow onion, peeled and sliced",
+      "amount": 180,
+      "unit": "g",
+      "section": "Chuck and onions"
+    },
+    {
+      "id": "i3",
+      "name": "unsalted butter",
+      "amount": 20,
+      "unit": "g",
+      "section": "Chuck and onions"
+    },
+    {
+      "id": "i4",
+      "name": "black pepper, divided",
+      "amount": 3,
+      "unit": "g",
+      "section": "Chuck and onions"
+    },
+    {
+      "id": "i5",
+      "name": "low-sodium beef broth, labeled gluten-free",
+      "amount": 240,
+      "unit": "g",
+      "section": "Tamari-ginger sauce"
+    },
+    {
+      "id": "i6",
+      "name": "reduced-sodium tamari, labeled gluten-free",
+      "amount": 115,
+      "unit": "g",
+      "section": "Tamari-ginger sauce"
+    },
+    {
+      "id": "i7",
+      "name": "packed light brown sugar",
+      "amount": 105,
+      "unit": "g",
+      "section": "Tamari-ginger sauce"
+    },
+    {
+      "id": "i8",
+      "name": "toasted sesame oil",
+      "amount": 25,
+      "unit": "g",
+      "section": "Tamari-ginger sauce"
+    },
+    {
+      "id": "i9",
+      "name": "unseasoned rice vinegar",
+      "amount": 30,
+      "unit": "g",
+      "section": "Tamari-ginger sauce"
+    },
+    {
+      "id": "i10",
+      "name": "fresh ginger, finely grated",
+      "amount": 12,
+      "unit": "g",
+      "section": "Tamari-ginger sauce"
+    },
+    {
+      "id": "i11",
+      "name": "garlic, minced",
+      "amount": 22,
+      "unit": "g",
+      "section": "Tamari-ginger sauce"
+    },
+    {
+      "id": "i12",
+      "name": "cornstarch, labeled gluten-free",
+      "amount": 18,
+      "unit": "g",
+      "section": "Finish and serve"
+    },
+    {
+      "id": "i13",
+      "name": "cold water",
+      "amount": 35,
+      "unit": "g",
+      "section": "Finish and serve"
+    },
+    {
+      "id": "i14",
+      "name": "gluten-free spaghetti or brown-rice noodles, dry",
+      "amount": 340,
+      "unit": "g",
+      "section": "Finish and serve"
+    },
+    {
+      "id": "i15",
+      "name": "scallions, trimmed and sliced",
+      "amount": 45,
+      "unit": "g",
+      "section": "Finish and serve"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "title": "Whisk the sauce",
+      "content": "Stir the broth, tamari, brown sugar, sesame oil, rice vinegar, ginger, garlic and half the pepper until the sugar mostly dissolves. Spread the sliced onion across the bottom of the slow cooker."
+    },
+    {
+      "id": "s2",
+      "title": "Sear the chuck",
+      "content": "Pat the beef dry and season with the remaining pepper. Heat a heavy skillet over medium-high. Sear the beef in batches in the butter just until browned on the outside, adding the butter in portions so it does not scorch. Move each batch onto the onions. Pour in the sauce and cover."
+    },
+    {
+      "id": "s3",
+      "title": "Let the crockpot do the work",
+      "content": "Cook on LOW for 4–5 hours. Start checking at 4 hours and give it more time if the chuck is still chewy. The slices should pull apart easily with a fork. Keep the lid on between checks."
+    },
+    {
+      "id": "s4",
+      "title": "Make the sauce glossy",
+      "content": "Ladle some cooking liquid into a small saucepan and bring to a simmer. Whisk the cornstarch with the cold water, whisk it into the simmering liquid, and cook about 1 minute, until glossy. Stir it back into the crockpot. Taste before adding salt."
+    },
+    {
+      "id": "s5",
+      "title": "Toss right before serving",
+      "content": "Cook the gluten-free noodles separately according to the package, checking early so they stay firm. Drain well. Toss with the beef, onions and enough sauce to coat, or spoon the beef over the noodles. Finish with the scallions. Store leftover noodles separately so they do not soak up all the sauce."
+    }
+  ],
+  "notes": [
+    {
+      "title": "Scale the food, not the clock",
+      "body": "All quantities are given by weight. Base batch serves six in a 4–6 quart slow cooker, subject to your model’s fill limits. Use a smaller crock for a half batch or divide a double batch into two crocks if needed. Follow your manual’s minimum and maximum fill; don’t multiply the cook time."
+    },
+    {
+      "title": "Keep it gluten-free",
+      "body": "Use tamari, broth, cornstarch and noodles labeled gluten-free, and check any added seasoning. Not all tamari is gluten-free. If avoiding cross-contact, use clean cookware and a clean colander, and don’t reuse wheat pasta water."
+    },
+    {
+      "title": "What changed from the Short",
+      "body": "Kept the seared chuck, onion bed, low slow-cook and starch finish. This version uses less brown sugar and a smaller amount of reduced-sodium tamari in place of the soy sauce. The quantities are a new six-serving adaptation, not a transcript or a tested cook."
+    }
+  ]
+}
