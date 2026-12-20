@@ -2,9 +2,10 @@ import { useState, useMemo } from 'react';
 import { Search, ArrowLeft, Minus, Plus, Clock, Users, ChevronRight } from 'lucide-react';
 import baseRecipesData from './data/recipes.json';
 import crockpotMongolianBeef from './data/crockpot-mongolian-beef-gf.json';
+import crockpotChickenAlfredo from './data/crockpot-chicken-alfredo-gf.json';
 
-// Keep the feature recipe separate from the existing collection.
-const recipesData = { ...baseRecipesData, recipes: [...baseRecipesData.recipes, crockpotMongolianBeef] };
+// Keep featured recipes separate from the imported collection.
+const recipesData = { ...baseRecipesData, recipes: [...baseRecipesData.recipes, crockpotMongolianBeef, crockpotChickenAlfredo] };
 
 // Photo paths in recipes.json are root-absolute ("/photos/x.jpg"); BASE_URL keeps them
 // working when the site is served from a subpath (GitHub Pages) as well as root (Netlify).
