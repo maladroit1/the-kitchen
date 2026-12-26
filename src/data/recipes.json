@@ -1,6 +1,6 @@
 {
   "schemaVersion": "v2",
-  "dataVersion": "2026-11-08",
+  "dataVersion": "2026-12-26",
   "source": "Box folder: Recipes",
   "recipes": [
     {
@@ -7044,6 +7044,166 @@
         {
           "title": "Shopping and timing",
           "body": "For the base six-serving batch, buy about 2 garlic bulbs to yield the listed peeled cloves and 1 large lemon for the zest and juice. Bulb and lemon sizes vary; weigh the prepared ingredients. Allow about 2 hours, with roughly 60 minutes active. Roast the chicken and garlic in parallel, then make the sauce and cook the pasta near assembly time."
+        }
+      ]
+    },
+    {
+      "id": "white-chicken-chili-v1",
+      "family": "white-chicken-chili",
+      "title": "White Chicken Chili",
+      "version": "v1",
+      "author": "Kristen",
+      "badge": "Crockpot",
+      "icon": "🥣",
+      "accent": "#556B35",
+      "description": "Shredded chicken, Great Northern beans, corn and diced chiles in a cumin-spiced bone broth.",
+      "baseServings": 6,
+      "servingsLabel": "bowls",
+      "activeMinutes": 15,
+      "totalMinutes": 375,
+      "tags": [
+        "chili",
+        "chicken",
+        "white beans",
+        "soup",
+        "dinner",
+        "chiles",
+        "crockpot",
+        "slow cooker",
+        "crockpot white chicken chili",
+        "slow cooker white chicken chili"
+      ],
+      "variants": {
+        "label": "Seasoning",
+        "options": [
+          {
+            "id": "original",
+            "name": "Kristen’s blend",
+            "default": true
+          },
+          {
+            "id": "extra",
+            "name": "+ Oregano & coriander"
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "id": "i1",
+          "name": "chicken breast",
+          "amount": 1,
+          "unit": "lb",
+          "section": "Chili"
+        },
+        {
+          "id": "i2",
+          "name": "bone broth",
+          "amount": 24,
+          "unit": "fl_oz",
+          "section": "Chili"
+        },
+        {
+          "id": "i3",
+          "name": "× 15 oz can of Great Northern beans, drained",
+          "amount": 2,
+          "unit": "whole",
+          "section": "Chili"
+        },
+        {
+          "id": "i4",
+          "name": "× 15 oz can of corn, drained",
+          "amount": 1,
+          "unit": "whole",
+          "section": "Chili"
+        },
+        {
+          "id": "i5",
+          "name": "× 4 oz can of diced chiles",
+          "amount": 2,
+          "unit": "whole",
+          "section": "Chili"
+        },
+        {
+          "id": "i6",
+          "name": "ground cumin",
+          "amount": 1,
+          "unit": "tsp",
+          "section": "Kristen’s seasonings"
+        },
+        {
+          "id": "i7",
+          "name": "paprika",
+          "amount": 1,
+          "unit": "tsp",
+          "section": "Kristen’s seasonings"
+        },
+        {
+          "id": "i8",
+          "name": "salt",
+          "amount": 1,
+          "unit": "tsp",
+          "section": "Kristen’s seasonings"
+        },
+        {
+          "id": "i9",
+          "name": "chili powder",
+          "amount": 1,
+          "unit": "tsp",
+          "section": "Kristen’s seasonings"
+        },
+        {
+          "id": "i10",
+          "name": "onion powder",
+          "amount": 1,
+          "unit": "tsp",
+          "section": "Kristen’s seasonings"
+        },
+        {
+          "id": "i11",
+          "name": "dried Mexican oregano",
+          "amount": 0.5,
+          "unit": "tsp",
+          "section": "Optional additions",
+          "variantIds": [
+            "extra"
+          ]
+        },
+        {
+          "id": "i12",
+          "name": "ground coriander",
+          "amount": 0.5,
+          "unit": "tsp",
+          "section": "Optional additions",
+          "variantIds": [
+            "extra"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "title": "Fill the Crockpot",
+          "content": "Stir the drained beans, drained corn, diced chiles, bone broth and all the seasonings except salt together in the Crockpot. Nestle the thawed, boneless, skinless chicken breasts into the broth and cover."
+        },
+        {
+          "id": "s2",
+          "title": "Slow-cook the chicken",
+          "content": "Allow about 6–8 hours on LOW or 3–4 hours on HIGH. Thin breasts can cook sooner, so check them early. Cook until a thermometer in the thickest part of each breast reads at least 165°F (74°C)."
+        },
+        {
+          "id": "s3",
+          "title": "Shred and serve",
+          "content": "Move the chicken to a clean plate and shred it with two forks. For thicker chili, mash a few beans against the side of the crock. Stir the chicken back in. Taste and add only as much of the salt as needed."
+        }
+      ],
+      "notes": [
+        {
+          "title": "Seasoning options",
+          "body": "Kristen’s blend uses cumin, paprika, salt, chili powder and onion powder. For a citrusy, herbal note without extra heat, try The Kitchen’s optional coriander and Mexican oregano. Crush the oregano between your palms as you add it to the broth."
+        },
+        {
+          "title": "Timing and yield",
+          "body": "The Kitchen suggests these steps for Kristen’s Crockpot chili. The time shown assumes 6 hours on LOW plus 15 minutes for prep and shredding. Cooking times and the six-bowl yield are estimates."
         }
       ]
     }
