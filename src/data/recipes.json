@@ -7206,6 +7206,84 @@
           "body": "The Kitchen suggests these steps for Kristen’s Crockpot chili. The time shown assumes 6 hours on LOW plus 15 minutes for prep and shredding. Cooking times and the six-bowl yield are estimates."
         }
       ]
+    },
+    {
+      "id": "crockpot-steak-bites-v1",
+      "family": "crockpot-steak-bites",
+      "title": "Crockpot Steak Bites",
+      "version": "v1",
+      "author": "Kristen",
+      "badge": "Saucy · Slow Cooker",
+      "icon": "🥩",
+      "accent": "#93472B",
+      "description": "Tender steak bites in a savory onion and bone broth gravy. Spoon the extra sauce over mashed potatoes or rice.",
+      "baseServings": 4,
+      "servingsLabel": "servings",
+      "activeMinutes": 5,
+      "totalMinutes": 305,
+      "tags": [
+        "beef",
+        "steak",
+        "steak bites",
+        "saucy",
+        "saucy crockpot steak bites",
+        "slow cooker",
+        "crockpot",
+        "dinner"
+      ],
+      "ingredients": [
+        {
+          "id": "i1",
+          "name": "steak bites",
+          "amount": 1,
+          "unit": "pack",
+          "section": "For the Crockpot"
+        },
+        {
+          "id": "i2",
+          "name": "bone broth",
+          "amount": 1,
+          "unit": "cup",
+          "section": "For the Crockpot"
+        },
+        {
+          "id": "i3",
+          "name": "dry onion soup mix",
+          "amount": 1,
+          "unit": "packet",
+          "section": "For the Crockpot"
+        },
+        {
+          "id": "i4",
+          "name": "au jus mix",
+          "amount": 1,
+          "unit": "packet",
+          "section": "For the Crockpot"
+        }
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "title": "Mix the sauce",
+          "content": "Whisk the onion soup mix and au jus mix into the bone broth in the Crockpot. Add the thawed steak bites and stir to coat."
+        },
+        {
+          "id": "s2",
+          "title": "Cook until tender",
+          "content": "Cover and cook on LOW for about 4–6 hours or on HIGH for 3–4 hours. Check at the shorter time. The bites are ready when a fork slides in easily."
+        },
+        {
+          "id": "s3",
+          "title": "Serve",
+          "content": "Stir the sauce and spoon it over the steak bites."
+        }
+      ],
+      "notes": [
+        {
+          "title": "Suggested method and timing",
+          "body": "The Kitchen suggests these steps for thawed steak bites. One batch uses one pack. Four servings and the cooking times are estimates. The total shown assumes 5 hours on LOW."
+        }
+      ]
     }
   ]
 }
