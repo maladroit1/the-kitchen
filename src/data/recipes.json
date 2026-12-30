@@ -1,6 +1,6 @@
 {
   "schemaVersion": "v2",
-  "dataVersion": "2026-12-26",
+  "dataVersion": "2026-12-30",
   "source": "Box folder: Recipes",
   "recipes": [
     {
@@ -7282,6 +7282,57 @@
         {
           "title": "Suggested method and timing",
           "body": "The Kitchen suggests these steps for thawed steak bites. One batch uses one pack. Four servings and the cooking times are estimates. The total shown assumes 5 hours on LOW."
+        }
+      ]
+    },
+    {
+      "id": "lentil-feta-bruschetta-dip-v1",
+      "family": "lentil-feta-bruschetta-dip",
+      "title": "Lentil, Feta & Bruschetta Dip",
+      "version": "v1",
+      "author": "Kristen",
+      "badge": "Simple · No cook · Eaten with chips",
+      "photo": "/photos/lentil-feta-bruschetta-dip.webp",
+      "photoAlt": "AI-generated image of lentil dip with diced tomatoes, crumbled feta and tortilla chips.",
+      "accent": "#98452B",
+      "description": "Use a whole package each of lentils, feta and bruschetta per batch. Serve with chips.",
+      "baseServings": 1,
+      "servingsLabel": "batch",
+      "tags": [
+        "simple",
+        "no cook",
+        "eaten with chips"
+      ],
+      "ingredients": [
+        {
+          "id": "i1",
+          "name": "Trader Joe’s steamed lentils (refrigerated)",
+          "amount": 1,
+          "unit": "pkg"
+        },
+        {
+          "id": "i2",
+          "name": "Trader Joe’s fat-free feta",
+          "amount": 1,
+          "unit": "pkg"
+        },
+        {
+          "id": "i3",
+          "name": "Trader Joe’s bruschetta (refrigerated)",
+          "amount": 1,
+          "unit": "pkg"
+        }
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "title": "Warm the lentils",
+          "content": "Warm the lentils and put them in a serving bowl."
+        },
+        {
+          "id": "s2",
+          "title": "Mix and serve",
+          "content": "Stir in the feta and bruschetta. Serve with chips."
         }
       ]
     }
