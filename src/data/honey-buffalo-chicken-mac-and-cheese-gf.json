@@ -1,0 +1,186 @@
+{
+  "id": "honey-buffalo-chicken-mac-and-cheese-gf-v1",
+  "family": "honey-buffalo-chicken-mac-and-cheese-gf",
+  "title": "Honey Buffalo Chicken Mac & Cheese",
+  "version": "v1",
+  "author": "The Kitchen · inspired by Nikita Fair via The Plant Slant",
+  "badge": "Gluten-Free · High Protein · Meal Prep",
+  "icon": "🍝",
+  "accent": "#AC4A25",
+  "description": "Creamy cottage-cheese and cheddar macaroni topped with crisp chicken breast tossed in a sweet, spicy honey-Buffalo glaze. Gluten-free chickpea elbows keep it hearty and protein-rich.",
+  "baseServings": 4,
+  "servingsLabel": "servings",
+  "activeMinutes": 25,
+  "totalMinutes": 35,
+  "tags": [
+    "gluten-free",
+    "chicken",
+    "pasta",
+    "mac and cheese",
+    "buffalo",
+    "high protein",
+    "meal prep",
+    "dinner"
+  ],
+  "photo": "/photos/honey-buffalo-chicken-mac-and-cheese-gf.webp",
+  "photoAlt": "AI-generated photo of gluten-free macaroni in creamy orange cheddar sauce topped with honey Buffalo chicken, a light ranch drizzle and chives.",
+  "feature": {
+    "kicker": "High-protein meal prep",
+    "highlight": "Blend the cheese sauce. Glaze the chicken separately.",
+    "caption": "Use labeled gluten-free chickpea or lentil elbows and gluten-free cheddar powder instead of the boxed cheese packet. The plated image is AI-generated and illustrative.",
+    "source": "https://youtube.com/shorts/nsGo2IslFN4?is=rjrcouchM3T1ieOo",
+    "credit": "Nikita Fair’s honey Buffalo chicken mac and cheese, reposted by The Plant Slant"
+  },
+  "ingredients": [
+    {
+      "id": "i1",
+      "name": "gluten-free chickpea or lentil elbow pasta, dry",
+      "amount": 227,
+      "unit": "g",
+      "section": "Mac and cheese"
+    },
+    {
+      "id": "i2",
+      "name": "plain 0% cottage cheese",
+      "amount": 340,
+      "unit": "g",
+      "section": "Mac and cheese"
+    },
+    {
+      "id": "i3",
+      "name": "reduced-fat sharp cheddar, finely shredded",
+      "amount": 56,
+      "unit": "g",
+      "section": "Mac and cheese"
+    },
+    {
+      "id": "i4",
+      "name": "cheddar cheese powder, labeled gluten-free",
+      "amount": 28,
+      "unit": "g",
+      "section": "Mac and cheese"
+    },
+    {
+      "id": "i5",
+      "name": "skim milk",
+      "amount": 120,
+      "unit": "g",
+      "section": "Mac and cheese"
+    },
+    {
+      "id": "i6",
+      "name": "Buffalo-style hot sauce, labeled gluten-free",
+      "amount": 60,
+      "unit": "g",
+      "section": "Mac and cheese"
+    },
+    {
+      "id": "i7",
+      "name": "boneless skinless chicken breast, thawed and cubed",
+      "amount": 680,
+      "unit": "g",
+      "section": "Honey Buffalo chicken"
+    },
+    {
+      "id": "i8",
+      "name": "cornstarch, labeled gluten-free",
+      "amount": 8,
+      "unit": "g",
+      "section": "Honey Buffalo chicken"
+    },
+    {
+      "id": "i9",
+      "name": "garlic salt, labeled gluten-free (start with half if sauces are salty)",
+      "amount": 3,
+      "unit": "g",
+      "section": "Honey Buffalo chicken"
+    },
+    {
+      "id": "i10",
+      "name": "onion powder, labeled gluten-free",
+      "amount": 2,
+      "unit": "g",
+      "section": "Honey Buffalo chicken"
+    },
+    {
+      "id": "i11",
+      "name": "olive or avocado oil",
+      "amount": 5,
+      "unit": "g",
+      "section": "Honey Buffalo chicken"
+    },
+    {
+      "id": "i12",
+      "name": "honey",
+      "amount": 42,
+      "unit": "g",
+      "section": "Honey Buffalo chicken"
+    },
+    {
+      "id": "i13",
+      "name": "Buffalo-style hot sauce, labeled gluten-free",
+      "amount": 60,
+      "unit": "g",
+      "section": "Honey Buffalo chicken"
+    },
+    {
+      "id": "i14",
+      "name": "light ranch dressing, labeled gluten-free (optional)",
+      "amount": 30,
+      "unit": "g",
+      "section": "To finish"
+    },
+    {
+      "id": "i15",
+      "name": "fresh chives, finely sliced (optional)",
+      "amount": 5,
+      "unit": "g",
+      "section": "To finish"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "title": "Blend the cheese sauce",
+      "content": "Blend the cottage cheese, shredded cheddar, gluten-free cheese powder, skim milk and the first portion of Buffalo sauce until completely smooth. Set aside."
+    },
+    {
+      "id": "s2",
+      "title": "Boil the elbows",
+      "content": "Cook the gluten-free chickpea or lentil pasta in fresh salted water according to the package, checking a minute early. Reserve a little cooking water, then drain in a clean colander."
+    },
+    {
+      "id": "s3",
+      "title": "Brown the chicken",
+      "content": "Pat the chicken dry, cut it into roughly 2 cm cubes, and toss with the garlic salt, onion powder and cornstarch. Heat the oil in a nonstick skillet over medium-high heat. Cook in a single layer, working in batches if necessary, turning until browned and the center of the largest piece reaches 165°F (74°C); about 7–10 minutes depending on cube size. Do not rely on time alone."
+    },
+    {
+      "id": "s4",
+      "title": "Make the honey Buffalo glaze",
+      "content": "Lower the heat to medium-low and add the honey and remaining Buffalo sauce to the cooked chicken. Toss for 2–5 minutes until the glaze clings to the chicken. Take off the heat to prevent burning."
+    },
+    {
+      "id": "s5",
+      "title": "Toss and portion",
+      "content": "Stir the smooth cheese sauce into the hot drained pasta over very low heat just until warm, adding a spoonful of reserved cooking water as needed. Avoid boiling the cottage-cheese sauce. Divide among bowls or meal-prep containers, top with the glazed chicken and finish with optional gluten-free ranch and chives."
+    }
+  ],
+  "notes": [
+    {
+      "title": "Keep it gluten-free",
+      "body": "Use chickpea or lentil pasta with an explicit gluten-free label. Check both portions of Buffalo sauce, cheddar powder, seasonings and ranch; use fresh water, clean utensils and a clean colander. The original boxed mac-and-cheese packet is replaced with labeled gluten-free cheddar powder; weigh it rather than assuming all packets are the same size."
+    },
+    {
+      "title": "Meal prep",
+      "body": "Cool promptly into shallow containers, refrigerate within 2 hours, and use within 3–4 days or freeze portions for longer storage. Reheat to 165°F (74°C) with a splash of milk; gently stir so the sauce stays creamy."
+    },
+    {
+      "title": "Add vegetables",
+      "body": "Peas, broccoli or steamed edamame work well. Add about 40–60 g of cooked vegetables per serving, loosely fold into the pasta, and adjust the sauce if needed."
+    },
+    {
+      "title": "About this version",
+      "body": "The video gives the original ingredient list and preparation. These are The Kitchen’s gluten-free gram-weight conversions and suggested seasoning quantities; four servings are assumed from the ingredient batch. The original creator’s nutrition claim is not recalculated for this adaptation. Ingredient labels and brands will affect nutrition. Not kitchen-tested. Photo is AI-generated."
+    }
+  ]
+}

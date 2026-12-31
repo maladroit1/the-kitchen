@@ -3,9 +3,10 @@ import { Search, ArrowLeft, Minus, Plus, Clock, Users, ChevronRight } from 'luci
 import baseRecipesData from './data/recipes.json';
 import crockpotMongolianBeef from './data/crockpot-mongolian-beef-gf.json';
 import crockpotChickenAlfredo from './data/crockpot-chicken-alfredo-gf.json';
+import honeyBuffaloChickenMac from './data/honey-buffalo-chicken-mac-and-cheese-gf.json';
 
 // Keep featured recipes separate from the imported collection.
-const recipesData = { ...baseRecipesData, recipes: [...baseRecipesData.recipes, crockpotMongolianBeef, crockpotChickenAlfredo] };
+const recipesData = { ...baseRecipesData, recipes: [...baseRecipesData.recipes, crockpotMongolianBeef, crockpotChickenAlfredo, honeyBuffaloChickenMac] };
 
 // Photo paths in recipes.json are root-absolute ("/photos/x.jpg"); BASE_URL keeps them
 // working when the site is served from a subpath (GitHub Pages) as well as root (Netlify).
@@ -628,6 +629,7 @@ function DetailView({ recipe, allRecipes, onBack, onSelect }) {
 
       {recipe.feature && (
         <figure className="mb-12 border border-stone-300 bg-stone-50/60">
+          {recipe.feature.photo && (
           <img
             src={assetUrl(recipe.feature.photo)}
             alt={recipe.feature.alt}
@@ -635,6 +637,7 @@ function DetailView({ recipe, allRecipes, onBack, onSelect }) {
             decoding="async"
             className="w-full aspect-[16/9] object-cover"
           />
+          )}
           <figcaption className="px-5 py-5 sm:px-7">
             <div className="font-mono text-[10px] uppercase tracking-[0.22em]" style={{ color: accent }}>
               {recipe.feature.kicker}
